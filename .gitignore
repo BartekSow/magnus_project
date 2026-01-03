@@ -1,0 +1,5 @@
+historia.txt
+*.xlsx
+*.png
+nohup.out
+__pycache__/
